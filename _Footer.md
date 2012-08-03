@@ -1,1 +1,1 @@
-Copyright 2012, Sploitego Project
+&copy; 2012, Sploitego Project
