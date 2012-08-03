@@ -1,1 +1,1 @@
-__FORCETOC__
+__TOC__
