@@ -1,1 +1,1 @@
-[[Sploitego---Maltego's-(Local)-Partner-in-Crime]]
+[[Welcome to Sploitego (Maltego's Local Partner in Crime)]]
