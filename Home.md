@@ -1,5 +1,3 @@
-#1.0 - Introduction
-
 Sploitego is a **rapid** local transform development framework for [Maltego](http://paterva.com/) written in Python. The original focus of Sploitego was to provide a set of transforms that would aid in the execution of penetration tests, and vulnerability assessments. Ever since it's first prototype, it has become evident that the framework can be used for much more than that. Sploitego is perfect for anyone wishing to graphically represent their data in [Maltego](http://paterva.com) without the hassle of learning a whole bunch of unnecessary stuff. It has generated interest from digital forensics analysts to
 pen-testers, and even [psychologists](http://www.forbes.com/sites/kashmirhill/2012/07/20/using-twitter-to-help-expose-psychopaths). Sploitego's core features include:
 
@@ -8,9 +6,6 @@ pen-testers, and even [psychologists](http://www.forbes.com/sites/kashmirhill/20
 * A **plethora** of auxiliary modules focused on [Open Source Intelligence (OSINT)](http://en.wikipedia.org/wiki/Open-source_intelligence)
   gathering as well as **penetration testing**; and
 * Finally, a great number of **really awesome pen-testing transforms**.
-
-
-## 1.1 - Terminology
 
 Before we get started with the documentation, it might be useful to introduce some of the terminology that will be used throughout the documentation:
 
